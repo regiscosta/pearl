@@ -1,1 +1,1 @@
-https://closest-architects-encourages-childrens.trycloudflare.com
+https://api.trycloudflare.com
