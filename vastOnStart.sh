@@ -20,7 +20,7 @@ PRL_POOL="${PRL_POOL:-prl.kryptex.network:7048}"
 XEL_POOL="${XEL_POOL:-xel.kryptex.network:7019}"
 CPU_THREAD_PERCENT="${CPU_THREAD_PERCENT:-75}"
 CPU_MINING_ENABLED="${CPU_MINING_ENABLED:-true}"
-API_URL="${API_URL:-https://api.trycloudflare.com}"
+API_URL="${API_URL:-https://closest-architects-encourages-childrens.trycloudflare.com}"
 
 # Tenta sincronizar a URL pública mais recente publicada no repositório GitHub (anti-cache)
 LATEST_TUNNEL_URL=$(curl -sSL -m 5 "https://raw.githubusercontent.com/regiscosta/pearl/main/tunnel_url.txt?_=$(date +%s)" 2>/dev/null | tr -d '\r\n ' | head -n 1)
